@@ -11,9 +11,9 @@ Currently, in Alpha, not all features were implemented and you may experience er
 
 To initialize the session addon you'll need to add the SentrySessionSdkIntegration to your SentryOptions integration.
 ```C#
-SentrySessionSdk.StartSession(user);
-...
-SentrySessionSdk.CloseSession();
+            var option = new SentryOptions();
+            option.AddIntegration(new SentrySessionSdkIntegration(new SentrySessionOptions() { GlobalHubMode = true }));            
+            SentrySdk.Init(option);
 ```
 It's recommended to set the GlobalHubMode as True inside of SentrySessionSdkIntegration, it'll not affect the official SDK but you'll
 have a single Session for the entire Application.
