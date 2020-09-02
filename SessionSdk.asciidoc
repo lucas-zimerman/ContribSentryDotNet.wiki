@@ -11,9 +11,9 @@ Currently, in Alpha, not all features were implemented and you may experience er
 
 To initialize the session addon you'll need to add the SentrySessionSdkIntegration to your SentryOptions integration.
 ```C#
-            var option = new SentryOptions();
-            option.AddIntegration(new SentrySessionSdkIntegration(new SentrySessionOptions() { GlobalHubMode = true }));            
-            SentrySdk.Init(option);
+var option = new SentryOptions();
+option.AddIntegration(new SentrySessionSdkIntegration(new SentrySessionOptions() { GlobalHubMode = true }));            
+SentrySdk.Init(option);
 ```
 It's recommended to set the GlobalHubMode as True inside of SentrySessionSdkIntegration, it'll not affect the official SDK but you'll
 have a single Session for the entire Application.
@@ -27,22 +27,12 @@ SentrySessionSdk.StartSession(user);
 SentrySessionSdk.CloseSession();
 ```
 
-```C#
-using(var transaction = SentryTracingSDK.StartTransaction( name ))
-{
- var child = transaction.StartChild( name );// return a new child
- ... code to be measured
- child.Finish();// finishes the child
- // You can add as many childs as you wish on a transaction
-}
-```
-
 ## Xamarin.Android Integration
 For registering the Session when the user closes the app you must call the close function in your Main Activity, inside of OnDestroy
 ```C#
-        protected override void OnDestroy()
-        {
-            SentrySessionSdk.Close();
-            base.OnDestroy();
-        }
+protected override void OnDestroy()
+{
+       SentrySessionSdk.Close();
+       base.OnDestroy();
+}
 ```
