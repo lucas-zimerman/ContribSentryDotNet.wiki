@@ -5,6 +5,7 @@
 # Status
 Currently, in Alpha, not all features were implemented and you may experience errors or loss of sessions.
 
+#### Nuget: https://www.nuget.org/packages/ContribSentry.SessionSdk
 
 # Configuration
 
