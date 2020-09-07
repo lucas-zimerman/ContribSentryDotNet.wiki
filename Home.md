@@ -1,6 +1,6 @@
 # ContribSentry V3.0.0
 
-#### Unnoficial addons for Sentry-dotnet.
+#### Unnoficial addons for [Sentry-dotnet](https://github.com/getsentry/sentry-dotnet).
 
 # Status
 Currently, in Alpha, not all features were implemented and you may experience errors or loss of data.
