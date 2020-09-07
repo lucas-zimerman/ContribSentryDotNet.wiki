@@ -16,6 +16,6 @@ Currently, in Alpha, not all features were implemented and you may experience er
 To initialize the addon you'll need to add the ContribSentrySdkIntegration to your SentryOptions integration.
 ```C#
 var option = new SentryOptions();
-option.AddIntegration(new ContribSentrySdkIntegration(new SentrySessionOptions());            
+option.AddIntegration(new ContribSentrySdkIntegration(new ContribSentryOptions());            
 SentrySdk.Init(option);
 ```
