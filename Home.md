@@ -9,7 +9,7 @@ Currently, in Alpha, not all features were implemented and you may experience er
 
 # Current Addons
 * [Session](Session)/Release Health
-* Tracing/Performance Monitor
+* [Tracing](Tracing)/Performance Monitor
 
 # Configuration
 
