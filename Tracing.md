@@ -1,11 +1,3 @@
-# sentry dotnet transaction addon V2.0.0
-
-
-### Unnoficial addon for adding Peformance support to Sentry-dotnet
-
-# Status
-Currently in Alpha, not all features were implemented and you may experience errors or lose of Performance events.
-
 Official Docs: https://docs.sentry.io/performance-monitoring/getting-started/
 
 # Configuration
