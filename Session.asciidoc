@@ -1,7 +1,3 @@
-# Sentry Session addon V1.0.0
-
-#### Unnoficial addon for adding Session support to Sentry-dotnet.
-
 # Status
 Currently, in Alpha, not all features were implemented and you may experience errors or loss of sessions.
 
