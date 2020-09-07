@@ -8,8 +8,8 @@ Currently, in Alpha, not all features were implemented and you may experience er
 #### Nuget: https://www.nuget.org/packages/ContribSentry.SessionSdk
 
 # Current Addons
-* Session/Release Health (Beta)
-* Tracing/Performance Monitor (Alpha)
+* Session/Release Health
+* Tracing/Performance Monitor
 
 # Configuration
 
