@@ -3,7 +3,7 @@
 #### Unnoficial addons for Sentry-dotnet.
 
 # Status
-Currently, in Alpha, not all features were implemented and you may experience errors or loss of sessions.
+Currently, in Alpha, not all features were implemented and you may experience errors or loss of data.
 
 #### Nuget: https://www.nuget.org/packages/ContribSentry.SessionSdk
 
