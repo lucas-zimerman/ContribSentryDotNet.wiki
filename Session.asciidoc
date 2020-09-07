@@ -1,24 +1,33 @@
-# Status
-Currently, in Alpha, not all features were implemented and you may experience errors or loss of sessions.
-
 #### Nuget: https://www.nuget.org/packages/ContribSentry.SessionSdk
 
 # Configuration
 
-To initialize the session addon you'll need to add the SentrySessionSdkIntegration to your SentryOptions integration.
+All configuration is inside of ContribSentryOptions, but for Session configuration, you have the following options:
+
+* GlobalSessionMode: I't recommended to set it as true since the Session is intended to be used by a Client Application and not a server. (Server session hasn't been fully tested so expect issues)
+
+* DistinctId: An unique Id of the Client's device (must be set by the developer if he wishes to track by the DeviceId and not the UserId)
+
+* sessionEnable (on constructor): Enables the session module, by default, it's set to true.
+
 ```C#
-var option = new SentryOptions();
-option.AddIntegration(new SentrySessionSdkIntegration(new SentrySessionOptions() { GlobalHubMode = true }));            
-SentrySdk.Init(option);
+var option = new ContribSentryOptions()
+{
+    GlobalSessionMode = true,
+    DistinctId = "123",
+    Environment = "prod"
+};
+
 ```
-It's recommended to set the GlobalHubMode as True inside of SentrySessionSdkIntegration, it'll not affect the official SDK but you'll
-have a single Session for the entire Application.
 
 # Usage
 
-For starting a session you simply call SentrySessionSdk.StartSession and for finishing the session you call 
+For starting a session you simply call ContribSentrySdk.StartSession and for finishing the session you call 
 ```C#
-SentrySessionSdk.StartSession(user);
+ContribSentrySdk.StartSession(user);
+or
+ContribSentrySdk.StartSession(null);//In case you have set the DistinctId
+
 ...
 SentrySessionSdk.CloseSession();
 ```
@@ -28,7 +37,7 @@ For registering the Session when the user closes the app you must call the close
 ```C#
 protected override void OnDestroy()
 {
-       SentrySessionSdk.Close();
+       ContribSentrySdk.Close();
        base.OnDestroy();
 }
 ```
