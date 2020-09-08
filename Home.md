@@ -5,7 +5,10 @@
 # Status
 Currently, in Alpha, not all features were implemented and you may experience errors or loss of data.
 
-#### Nuget: https://www.nuget.org/packages/ContribSentry.SessionSdk
+#### Nuget: 
+Main Sdk: https://www.nuget.org/packages/ContribSentry/3.0.0
+
+AspNetCore Integration: https://www.nuget.org/packages/ContribSentry.AspNetCore/
 
 # Current Addons
 * [Session](Session)/Release Health
