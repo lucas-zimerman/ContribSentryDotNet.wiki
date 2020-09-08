@@ -1,4 +1,5 @@
-#### Nuget: https://www.nuget.org/packages/ContribSentry.SessionSdk
+#### Nuget: https://www.nuget.org/packages/ContribSentry/
+
 
 # Configuration
 
