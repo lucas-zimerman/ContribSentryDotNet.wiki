@@ -12,7 +12,7 @@ AspNetCore Integration: https://www.nuget.org/packages/ContribSentry.AspNetCore/
 # Current Addons
 * [Session](Session)/Release Health
 * [Tracing](Tracing)/Performance Monitor
-* Cache Service
+* [Cache](Cache) Service
 
 # Configuration
 
