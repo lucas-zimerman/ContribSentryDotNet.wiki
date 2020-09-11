@@ -5,7 +5,7 @@
 # Status [BETA]
 
 #### Nuget: 
-Main Sdk: https://www.nuget.org/packages/ContribSentry/3.0.0
+Main SDK: https://www.nuget.org/packages/ContribSentry/3.0.0
 
 AspNetCore Integration: https://www.nuget.org/packages/ContribSentry.AspNetCore/
 
@@ -22,3 +22,6 @@ var option = new SentryOptions();
 option.AddIntegration(new ContribSentrySdkIntegration());            
 SentrySdk.Init(option);
 ```
+
+# Debug
+If you need additional debug information, ContribSentry will respect the Debug flag in SentrySDK so if you set it to True you'll also receive debug information from ContribSentrySdk.
