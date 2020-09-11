@@ -1,3 +1,5 @@
+### Launched: V3.1.0
+
 When enabled in ContribSentryOptions, the SDK will always try to cache your Session and Tracing Data and release those when they are sent to Sentry.
 
 ## Event Caching
