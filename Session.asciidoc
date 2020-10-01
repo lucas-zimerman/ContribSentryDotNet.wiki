@@ -38,7 +38,10 @@ For registering the Session when the user closes the app you must call the close
 ```C#
 protected override void OnDestroy()
 {
-       ContribSentrySdk.Close();
+       ContribSentrySdk.Close();// or ContribSentrySdk.Sleep();
        base.OnDestroy();
 }
 ```
+
+## Xamarin.Forms Integration
+Add the calls to SentryContribSdk.Sleep() and Resume() inside of App.xaml.cs under OnSleep and OnResume.
