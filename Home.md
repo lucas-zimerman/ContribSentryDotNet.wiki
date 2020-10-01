@@ -1,11 +1,11 @@
-# ContribSentry V3.1.0
+# ContribSentry V3.1.4
 
 #### Unnoficial addons for [Sentry-dotnet](https://github.com/getsentry/sentry-dotnet).
 
 # Status [BETA]
 
 #### Nuget: 
-Main SDK: https://www.nuget.org/packages/ContribSentry/3.0.0
+Main SDK: https://www.nuget.org/packages/ContribSentry/3.1.4
 
 AspNetCore Integration: https://www.nuget.org/packages/ContribSentry.AspNetCore/
 
