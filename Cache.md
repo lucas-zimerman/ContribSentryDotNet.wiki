@@ -15,7 +15,7 @@ By default, you can store 100 Transactions or Sessions + 100 SentryEvents, to ch
 #### Xamarin.Forms/Android/Ios
 It's recommended to set CacheDirPath with `Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Personal), "Sentry")`
 
-#### Sleep/Resume
+### Sleep/Resume
 When your app moves to the background or your app closes, ContribSentry might lose information, to avoid that, simply call ContribSentrySdk.Sleep when your app is moving to background or is closing, and ContribSentrySdk.Resume when your app goes back to foreground.
 
 On a Xamarin forms application, you can place those functions at App.xaml.cs inside of OnResume and OnSleep.
