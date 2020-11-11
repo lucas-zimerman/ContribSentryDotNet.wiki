@@ -1,4 +1,4 @@
-# ContribSentry V3.1.4
+# ContribSentry V3.1.7 
 
 #### Unnoficial addons for [Sentry-dotnet](https://github.com/getsentry/sentry-dotnet).
 
