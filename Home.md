@@ -5,7 +5,7 @@
 # Status [BETA]
 
 #### Nuget: 
-Main SDK: https://www.nuget.org/packages/ContribSentry/3.1.4
+Main SDK: https://www.nuget.org/packages/ContribSentry/3.1.7
 
 AspNetCore Integration: https://www.nuget.org/packages/ContribSentry.AspNetCore/
 
