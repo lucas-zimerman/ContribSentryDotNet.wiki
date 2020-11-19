@@ -25,3 +25,11 @@ SentrySdk.Init(option);
 
 # Debug
 If you need additional debug information, ContribSentry will respect the Debug flag in SentrySDK so if you set it to True you'll also receive debug information from ContribSentrySdk.
+
+# Xamarin
+For transactions to be registered you may have to add a linker rule for your Android/IOS project
+```XML
+  <assembly fullname="ContribSentry">
+	  <type fullname="*" preserve="all"/>
+  </assembly>	
+```
